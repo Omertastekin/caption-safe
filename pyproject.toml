@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "caption-safe"
+version = "0.1.0"
+description = "Keep burned-in captions inside the safe area of vertical video, using real font measurements"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+keywords = ["captions", "subtitles", "srt", "reels", "vertical-video", "safe-area"]
+dependencies = ["Pillow>=10.1"]
+
+[project.urls]
+Repository = "https://github.com/Omertastekin/caption-safe"
+Issues = "https://github.com/Omertastekin/caption-safe/issues"
+
+[project.scripts]
+caption-safe = "caption_safe.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
